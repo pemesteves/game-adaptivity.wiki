@@ -19,3 +19,30 @@
 
 ## Which content can be adapted and how to adapt it
 
+* **Blocks / Boxes**:
+   * Number
+   * Placement
+* **Coins**:
+   * Number
+   * Placement
+* **Enemies** (there are different types of enemies ➡️ maybe study the effect of each type?):
+   * Number
+   * Placement
+* **Gaps / Holes**:
+   * Height
+   * Number
+   * Placement
+   * Width
+* **Platforms**
+   * ~Movement Direction~
+   * Number
+   * Placement
+   * ~Slope~
+* **Powerups**
+   * Number
+* **Spawn Points**
+   * Number = Enemy Placement
+
+
+
+
