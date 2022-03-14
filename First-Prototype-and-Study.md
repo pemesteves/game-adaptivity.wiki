@@ -1,6 +1,6 @@
 **MAIN GOAL:** Correlate players' profiles with their preference for certain game content
 
-## What can be used to create players' profiles?
+# What can be used to create players' profiles?
 
 1. **Demographic data**
    * Gender
@@ -15,7 +15,7 @@
    * Experience with platformers
    * Experience with Super Mario Bros.
 
-## Which content can be adapted and how to adapt it
+# Which content can be adapted and how to adapt it
 
 * **Blocks / Boxes**:
    * Number
@@ -41,6 +41,14 @@
 * **Spawn Points**
    * Number = Enemy Placement
 
+# What data should be collected to correlate these two variables?
 
-
-
+* Players' qualitative feedback (?) ➡️ Is it important?
+   * Questions like: How do you feel about the width of the spaces?
+       - Too narrow
+       - Perfect size
+       - Too large
+* Players' in-game behavior
+   * Number of players' jumps
+   * Did the player die in a gap?
+   * ...
