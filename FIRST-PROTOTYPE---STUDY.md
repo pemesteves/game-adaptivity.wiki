@@ -1,5 +1,3 @@
-# FIRST PROTOTYPE + STUDY
-
 **MAIN GOAL:** Correlate players' profiles with their preference for certain game content
 
 ## What can be used to create players' profiles?
