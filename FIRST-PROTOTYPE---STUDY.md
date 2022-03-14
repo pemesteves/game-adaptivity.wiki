@@ -1,6 +1,6 @@
 # FIRST PROTOTYPE + STUDY
 
-**MAIN GOAL:** Correlate players' profiles with game content
+**MAIN GOAL:** Correlate players' profiles with their preference for certain game content
 
 ## What can be used to create players' profiles?
 
@@ -15,4 +15,7 @@
 3. **Gaming Experience**
    * Experience with games in general
    * Experience with platformers
-   * Experience with Super Mario Bros## 
+   * Experience with Super Mario Bros.
+
+## Which content can be adapted and how to adapt it
+
