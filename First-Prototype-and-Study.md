@@ -15,7 +15,7 @@
    * Experience with platformers
    * Experience with Super Mario Bros.
 
-# Which content can be adapted and how to adapt it
+# Which content can be adapted and how to adapt it?
 
 * **Blocks / Boxes**:
    * Number
