@@ -62,3 +62,7 @@
 # What is the target group?
 
 * Everyone: share the prototype with gaming and game dev communities on itch.io, Discord, Facebook, and Twitter.
+
+# Work Plan
+![Gantt Chart](https://user-images.githubusercontent.com/36743339/158365172-82f5bfc2-0432-4891-906e-59f528abb2bc.png)
+
