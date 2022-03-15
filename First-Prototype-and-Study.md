@@ -52,3 +52,13 @@
    * Number of players' jumps
    * Did the player die in a gap?
    * ...
+* Collect data of the overall experience with the questionnaire and study, or even if people would like to have a game that would adapt to their profiles (?) ➡️ Is it important?
+
+# Where will we deploy the prototype?
+
+* [itch.io](https://itch.io)
+   * Current link: [https://pemesteves.itch.io/test](https://pemesteves.itch.io/test?secret=d85VQu6WaS2LRTmUEDnvJgRIag)
+
+# What is the target group?
+
+* Everyone: share the prototype with gaming and game dev communities on itch.io, Discord, Facebook, and Twitter.
