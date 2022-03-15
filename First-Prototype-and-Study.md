@@ -32,10 +32,8 @@
    * Placement
    * Width
 * **Platforms**
-   * ~Movement Direction~
    * Number
    * Placement
-   * ~Slope~
 * **Powerups**
    * Number
 * **Spawn Points**
@@ -43,8 +41,8 @@
 
 # What data should be collected to correlate these two variables?
 
-* Players' qualitative feedback (?) ➡️ Is it important?
-   * Questions like: How do you feel about the width of the spaces?
+* Players' qualitative feedback
+   * Questions like: How did you feel about the width of the spaces?
        - Too narrow
        - Perfect size
        - Too large
