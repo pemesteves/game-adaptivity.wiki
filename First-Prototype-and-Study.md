@@ -54,6 +54,13 @@
    * ...
 * Collect data of the overall experience with the questionnaire and study, or even if people would like to have a game that would adapt to their profiles (?) ➡️ Is it important?
 
+# How will the data be collected?
+
+* Concluding the test sends an AJAX request with the data into a Google Script.
+* The [Google Script](https://script.google.com/macros/s/AKfycbym0N_gk71EJgRuFozPkJzV78dIdNvcYxLiaRhBypCBWFIyL311B1R80btiMIJQKdV_/exec) will store the data in a [Google spreadsheet](https://docs.google.com/spreadsheets/d/1S3oo0GGylwNydbf7TdeId_PnZUJcsmAGlFWhBjKkG2U/edit).
+
+* **TODO**: Decide if everything will be in the same spreadsheet or if it can be split into several spreadsheets (this can also be done after data has been collected).
+
 # Where will we deploy the prototype?
 
 * [itch.io](https://itch.io)
