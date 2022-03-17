@@ -1,73 +1,37 @@
-**MAIN GOAL:** Correlate players' profiles with their preference for certain game content
+# **Page 1 - Demographics**
+## **Demographics Questionnaire**
 
-# What can be used to create players' profiles?
+* Gender (Male, Female, Prefer not to answer, Other)
+* Age (0-125)
+* Home Location (Country)
+* Born Location (Country)
+* Level of Education (Some High School, High School, Bachelor's Degree, Master's Degree, Ph.D. or higher, Trade School, Prefer not to answer)
 
-1. **Demographic data**
-   * Gender
-   * Age
-   * Home Location
-   * Born Location
-   * Level of Education
-2. **Personality**
-   * Use of BFI-10 (with the 11th question) to create profiles
-3. **Gaming Experience**
-   * Experience with games in general
-   * Experience with platformers
-   * Experience with Super Mario Bros.
+# **Page 2 - Big Five Inventory-10**
+## **Personality Questionnaire**
 
-# Which content can be adapted and how to adapt it?
+| | Disagree Strongly | Disagree a little | Neither agree nor disagree | Agree a little | Agree strongly |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| I see myself as someone who is reserved. |⚪|⚪|⚪|⚪|⚪|
+| I see myself as someone who is generally trusting. |⚪|⚪|⚪|⚪|⚪|
+| I see myself as someone who tends to be lazy.	 |⚪|⚪|⚪|⚪|⚪|
+| I see myself as someone who is relaxed, handles stress well. |⚪|⚪|⚪|⚪|⚪|
+| I see myself as someone who has few artistic interests. |⚪|⚪|⚪|⚪|⚪|
+| I see myself as someone who is outgoing, sociable. |⚪|⚪|⚪|⚪|⚪|
+| I see myself as someone who tends to find fault with others. |⚪|⚪|⚪|⚪|⚪|
+| I see myself as someone who does a thorough job. |⚪|⚪|⚪|⚪|⚪|
+| I see myself as someone who gets nervous easily. |⚪|⚪|⚪|⚪|⚪|
+| I see myself as someone who has an active imagination. |⚪|⚪|⚪|⚪|⚪|
+| I see myself as someone who is considerate and kind to almost everyone. |⚪|⚪|⚪|⚪|⚪|
 
-* **Blocks / Boxes**:
-   * Number
-   * Placement
-* **Coins**:
-   * Number
-   * Placement
-* **Enemies** (there are different types of enemies ➡️ maybe study the effect of each type?):
-   * Number
-   * Placement
-* **Gaps / Holes**:
-   * Height
-   * Number
-   * Placement
-   * Width
-* **Platforms**
-   * Number
-   * Placement
-* **Powerups**
-   * Number
-* **Spawn Points**
-   * Number = Enemy Placement
+# **Page 3 - Gaming Experience**
+## **Gaming Experience Questionnaire**
 
-# What data should be collected to correlate these two variables?
+| | Disagree Strongly | Disagree a little | Neither agree nor disagree | Agree a little | Agree strongly |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| I have experience with video games (in general). |⚪|⚪|⚪|⚪|⚪|
+| I have experience with the platform game genre. |⚪|⚪|⚪|⚪|⚪|
+| I played Super Mario Bros. before. |⚪|⚪|⚪|⚪|⚪|
+| I am acquainted with Super Mario Bros. mechanics. |⚪|⚪|⚪|⚪|⚪|
 
-* Players' qualitative feedback
-   * Questions like: How did you feel about the width of the spaces?
-       - Too narrow
-       - Perfect size
-       - Too large
-* Players' in-game behavior
-   * Number of players' jumps
-   * Did the player die in a gap?
-   * ...
-* Collect data of the overall experience with the questionnaire and study, or even if people would like to have a game that would adapt to their profiles (?) ➡️ Is it important?
-
-# How will the data be collected?
-
-* Concluding the test sends an AJAX request with the data into a Google Script.
-* The [Google Script](https://script.google.com/macros/s/AKfycbym0N_gk71EJgRuFozPkJzV78dIdNvcYxLiaRhBypCBWFIyL311B1R80btiMIJQKdV_/exec) will store the data in a [Google spreadsheet](https://docs.google.com/spreadsheets/d/1S3oo0GGylwNydbf7TdeId_PnZUJcsmAGlFWhBjKkG2U/edit).
-
-* **TODO**: Decide if everything will be in the same spreadsheet or if it can be split into several spreadsheets (this can also be done after data has been collected).
-
-# Where will we deploy the prototype?
-
-* [itch.io](https://itch.io)
-   * Current link: [https://pemesteves.itch.io/test](https://pemesteves.itch.io/test?secret=d85VQu6WaS2LRTmUEDnvJgRIag)
-
-# What is the target group?
-
-* Everyone: share the prototype with gaming and game dev communities on itch.io, Discord, Facebook, and Twitter.
-
-# Work Plan
-![Gantt Chart](https://user-images.githubusercontent.com/36743339/158365172-82f5bfc2-0432-4891-906e-59f528abb2bc.png)
-
+# **Page 4 - Game Level with less enemies**
