@@ -34,4 +34,14 @@
 | I played Super Mario Bros. before. |⚪|⚪|⚪|⚪|⚪|
 | I am acquainted with Super Mario Bros. mechanics. |⚪|⚪|⚪|⚪|⚪|
 
-# **Page 4 - Game Level with less enemies**
+# **Page 4 - Game Level with fewer enemies**
+
+# **Page 5 - Question about the last level**
+
+* How did you feel about the number of enemies in the previous level?
+   * Too few
+   * Few
+   * Perfect number
+   * Many
+   * Too many
+
