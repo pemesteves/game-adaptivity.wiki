@@ -38,10 +38,4 @@
 
 # **Page 5 - Question about the last level**
 
-* How did you feel about the number of enemies in the previous level?
-   * Too few
-   * Few
-   * Perfect number
-   * Many
-   * Too many
-
+* How did you feel about the number of enemies in the previous level? - 5 levels (Too few - Too many)
