@@ -38,18 +38,18 @@
 
 ## Levels 
 
-* **Level with fewer enemies**
-* **Level with an average number of enemies**
-* **Level with more enemies**
-* **Level with fewer enemy types**
-* **Level with an average number of enemy types**
-* **Level with more enemy types**
-* **Level with narrower gaps**
-* **Level with average gap width**
-* **Level with wider gaps**
-* **Level with fewer coins**
-* **Level with an average number of coins**
-* **Level with more coins**
+* **L1: Level with fewer enemies**
+* **L2: Level with an average number of enemies**
+* **L3: Level with more enemies**
+* **L4: Level with fewer enemy types**
+* **L5: Level with an average number of enemy types**
+* **L6: Level with more enemy types**
+* **L7: Level with narrower gaps**
+* **L8: Level with average gap width**
+* **L9: Level with wider gaps**
+* **L10: Level with fewer coins**
+* **L11: Level with an average number of coins**
+* **L12: Level with more coins**
 
 ## Questions
 
@@ -60,12 +60,12 @@
 
 ## In-Game Behavior
 
-* Number of Jumps
-* Number of Coins Collected (Ratio Collected / Available)
-* Cause of Death (if applicable)
-* Number of Enemies Killed (Ratio Killed / Available)
-* Number of Collisions with each enemy
-* Number of Powerups Collected (Ratio Collected / Available)
+* B1: Number of Jumps
+* B2: Number of Coins Collected (Ratio Collected / Available)
+* B3: Cause of Death (if applicable)
+* B4: Number of Enemies Killed (Ratio Killed / Available)
+* B5: Number of Collisions with each enemy
+* B6: Number of Powerups Collected (Ratio Collected / Available)
 
 # Last Page
 
