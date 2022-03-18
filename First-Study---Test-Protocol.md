@@ -50,6 +50,9 @@
 * **L10: Level with fewer coins**
 * **L11: Level with an average number of coins**
 * **L12: Level with more coins**
+* **L10: Level with fewer powerups**
+* **L11: Level with an average number of powerups**
+* **L12: Level with more powerups**
 
 ## Questions
 
@@ -57,6 +60,7 @@
 * Q2: How did you feel about the average width of gaps in the previous level? - 5 levels (Too narrow - Too wide)
 * Q3: How did you feel about the variety of enemies at the previous level? - 5 levels (Too little varied - Too varied)
 * Q4: How did you feel about the number of coins in the previous level? - 5 levels (Too few - Too many)
+* Q5: How did you feel about the number of powerups in the previous level? - 5 levels (Too few - Too many)
 
 ## In-Game Behavior
 
