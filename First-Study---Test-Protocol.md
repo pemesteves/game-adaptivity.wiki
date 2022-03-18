@@ -34,8 +34,39 @@
 | I played Super Mario Bros. before. |⚪|⚪|⚪|⚪|⚪|
 | I am acquainted with Super Mario Bros. mechanics. |⚪|⚪|⚪|⚪|⚪|
 
-# **Page 4 - Game Level with fewer enemies**
+# Following Pages
 
-# **Page 5 - Question about the last level**
+## Levels 
 
-* How did you feel about the number of enemies in the previous level? - 5 levels (Too few - Too many)
+* **Level with fewer enemies**
+* **Level with an average number of enemies**
+* **Level with more enemies**
+* **Level with fewer enemy types**
+* **Level with an average number of enemy types**
+* **Level with more enemy types**
+* **Level with narrower gaps**
+* **Level with average gap width**
+* **Level with wider gaps**
+* **Level with fewer coins**
+* **Level with an average number of coins**
+* **Level with more coins**
+
+## Questions
+
+* Q1: How did you feel about the number of enemies in the previous level? - 5 levels (Too few - Too many)
+* Q2: How did you feel about the average width of gaps in the previous level? - 5 levels (Too narrow - Too wide)
+* Q3: How did you feel about the variety of enemies at the previous level? - 5 levels (Too little varied - Too varied)
+* Q4: How did you feel about the number of coins in the previous level? - 5 levels (Too few - Too many)
+
+## In-Game Behavior
+
+* Number of Jumps
+* Number of Coins Collected (Ratio Collected / Available)
+* Cause of Death (if applicable)
+* Number of Enemies Killed (Ratio Killed / Available)
+* Number of Collisions with each enemy
+* Number of Powerups Collected (Ratio Collected / Available)
+
+# Last Page
+
+* Commentaries if the user wants.
