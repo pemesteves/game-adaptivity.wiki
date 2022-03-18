@@ -66,6 +66,7 @@
 * B4: Number of Enemies Killed (Ratio Killed / Available)
 * B5: Number of Collisions with each enemy
 * B6: Number of Powerups Collected (Ratio Collected / Available)
+* B7: Time spent in the Level
 
 # Last Page
 
