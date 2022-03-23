@@ -3,8 +3,6 @@
 
 * Gender (Male, Female, Prefer not to answer, Other)
 * Age (0-125)
-* Home Location (Country)
-* Born Location (Country)
 * Level of Education (Some High School, High School, Bachelor's Degree, Master's Degree, Ph.D. or higher, Trade School, Prefer not to answer)
 
 # **Page 2 - Big Five Inventory-10**
