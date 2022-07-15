@@ -1,4 +1,4 @@
-IMB uses an engine that abstracts most of its code like most games.
+Infinite Mario Bros (IMB) uses an engine that abstracts most of its code like most games.
 The authors of the [JS port](https://github.com/OpenHTML5Games/games-mirror/tree/gh-pages/dist/mariohtml5) created the game engine, which is available with the game.
 The engine was not modified for these studies since it provided everything they needed.
 The use of the game engine is not restricted to IMB since it is generic enough to develop other similar web games.
