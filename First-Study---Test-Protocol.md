@@ -72,4 +72,4 @@
 
 # Last Page
 
-* Comments if the user wants.
+* Comments (optional).
